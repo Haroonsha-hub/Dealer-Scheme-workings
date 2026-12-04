@@ -253,20 +253,21 @@ ul.plain{margin:0;padding-left:18px}
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <script>
-/* Slab rules for November 2026 (Opus letter IN2-011126-V05-002 + Allwood South Kerala letter). Update this block when the letter changes. */
+/* Slab rules for December 2026 (Opus letter IN2-011226-V09-002 + Allwood South Kerala letter). Update this block when the letter changes. */
 window.SLABS = {
- "month": "November 2026",
- "letter": "IN2-011126-V05-002 · Kerala (Allwood: Oct 2026 South Kerala letter)",
+ "month": "December 2026",
+ "letter": "IN2-011226-V09-002 · Kerala (Allwood: Oct 2026 South Kerala letter)",
  "schemes": [
   {
    "group": "Early Bird",
    "name": "Early Bird",
-   "ends": "2026-11-30",
+   "ends": "2026-12-31",
+   "note": "EB2 and EB3 count billing from 1 Dec.",
    "parts": [
     {
      "label": "EB1",
-     "period": "1–11 Nov",
-     "ends": "2026-11-11",
+     "period": "1–9 Dec",
+     "ends": "2026-12-09",
      "unit": "₹",
      "basis": "EB1 GSR(Q)",
      "pctCol": "EB1 CN%",
@@ -274,61 +275,63 @@ window.SLABS = {
      "slabs": [
       {
        "min": 50000,
-       "pct": 0.013
+       "pct": 0.004
       },
       {
        "min": 100000,
-       "pct": 0.017
+       "pct": 0.005
       },
       {
        "min": 200000,
-       "pct": 0.021
+       "pct": 0.006
       }
      ]
     },
     {
      "label": "EB2",
-     "period": "12–19 Nov",
-     "ends": "2026-11-19",
+     "period": "1–16 Dec",
+     "ends": "2026-12-16",
      "unit": "₹",
      "basis": "EB2 GSR(Q)",
      "pctCol": "EB2 CN%",
      "cnCol": "EB2 CN",
+     "note": "GSR counted from 1 Dec.",
      "slabs": [
       {
-       "min": 50000,
-       "pct": 0.009
-      },
-      {
        "min": 100000,
-       "pct": 0.012
+       "pct": 0.004
       },
       {
        "min": 200000,
-       "pct": 0.015
+       "pct": 0.005
+      },
+      {
+       "min": 400000,
+       "pct": 0.006
       }
      ]
     },
     {
      "label": "EB3",
-     "period": "20–26 Nov",
-     "ends": "2026-11-26",
+     "period": "1–23 Dec",
+     "ends": "2026-12-23",
      "unit": "₹",
      "basis": "EB3 GSR(Q)",
      "pctCol": "EB3 CN%",
      "cnCol": "EB3 CN",
+     "note": "GSR counted from 1 Dec.",
      "slabs": [
       {
-       "min": 50000,
+       "min": 200000,
+       "pct": 0.004
+      },
+      {
+       "min": 400000,
        "pct": 0.005
       },
       {
-       "min": 100000,
-       "pct": 0.007
-      },
-      {
-       "min": 200000,
-       "pct": 0.009
+       "min": 750000,
+       "pct": 0.006
       }
      ]
     }
@@ -337,8 +340,8 @@ window.SLABS = {
   {
    "group": "Rise to Shine",
    "name": "Rise to Shine",
-   "period": "1–5 Nov",
-   "ends": "2026-11-05",
+   "period": "1–5 Dec",
+   "ends": "2026-12-05",
    "parts": [
     {
      "label": "GSR gift",
@@ -349,11 +352,11 @@ window.SLABS = {
      "slabs": [
       {
        "min": 20000,
-       "gift": "12 New Year calendars"
+       "gift": "3 Opus T-shirts"
       },
       {
        "min": 30000,
-       "gift": "20 New Year calendars"
+       "gift": "5 Opus T-shirts"
       }
      ]
     }
@@ -362,14 +365,15 @@ window.SLABS = {
   {
    "group": "Luxury",
    "name": "Luxury emulsions",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Volume CN",
      "basis": "Act",
      "pctCol": "CN%",
      "cnCol": "CN",
+     "note": "Includes One Inspire Clear Coat Tile Guard and Pure Legend.",
      "slabs": [
       {
        "min": 40,
@@ -389,39 +393,29 @@ window.SLABS = {
       },
       {
        "min": 400,
-       "pct": 0.05
+       "pct": 0.0475
       },
       {
        "min": 700,
-       "pct": 0.0525
+       "pct": 0.05
       },
       {
        "min": 1000,
-       "pct": 0.055
+       "pct": 0.0525
       },
       {
        "min": 1200,
-       "pct": 0.0575
+       "pct": 0.055
       }
      ]
-    },
-    {
-     "label": "Interior topcoats fixed CN",
-     "period": "till 28 Nov",
-     "ends": "2026-11-28",
-     "basis": "Lux Int",
-     "every": {
-      "size": 50,
-      "amt": 300
-     }
     }
    ]
   },
   {
    "group": "Premium",
    "name": "Premium emulsions",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Volume CN",
@@ -447,24 +441,20 @@ window.SLABS = {
        "pct": 0.0625
       },
       {
-       "min": 1000,
+       "min": 1250,
        "pct": 0.065
       },
       {
-       "min": 1500,
+       "min": 2000,
        "pct": 0.0675
       },
       {
-       "min": 2000,
+       "min": 3000,
        "pct": 0.07
       },
       {
-       "min": 3000,
-       "pct": 0.0725
-      },
-      {
        "min": 4000,
-       "pct": 0.075
+       "pct": 0.0725
       }
      ]
     }
@@ -473,15 +463,15 @@ window.SLABS = {
   {
    "group": "Neo Star & Ever Wash",
    "name": "Neo Star & Ever Clear extra CN",
-   "period": "till 28 Nov",
-   "ends": "2026-11-28",
+   "period": "till 28 Dec",
+   "ends": "2026-12-28",
    "parts": [
     {
      "label": "Neo Star",
      "basis": "Neo Star Vol",
      "every": {
       "size": 100,
-      "amt": 250
+      "amt": 1000
      }
     },
     {
@@ -497,8 +487,8 @@ window.SLABS = {
   {
    "group": "Floor Shade & Tile Shade",
    "name": "Neo Floor & Tile Shade",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Volume CN",
@@ -546,8 +536,8 @@ window.SLABS = {
   {
    "group": "Economy Emulsions",
    "name": "Economy & sub-economy emulsions",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Economy (Color Smart + Power Bright)",
@@ -577,15 +567,15 @@ window.SLABS = {
       },
       {
        "min": 1500,
-       "pct": 0.0475
+       "pct": 0.045
       },
       {
        "min": 2000,
-       "pct": 0.05
+       "pct": 0.0475
       },
       {
        "min": 3500,
-       "pct": 0.055
+       "pct": 0.0525
       }
      ]
     },
@@ -597,6 +587,7 @@ window.SLABS = {
      ],
      "pctCol": "CN%#2",
      "valueCol": "Sub Eco Val",
+     "note": "Color Fresh Shine: extra 2% one-time CN on 200 L (once per dealer).",
      "slabs": [
       {
        "min": 100,
@@ -616,39 +607,54 @@ window.SLABS = {
       },
       {
        "min": 2000,
-       "pct": 0.0375
+       "pct": 0.035
       },
       {
        "min": 3000,
-       "pct": 0.0425
+       "pct": 0.04
       }
      ]
     },
     {
-     "label": "Color Smart extra CN",
-     "basis": "Colour Smart Vol",
-     "every": {
-      "size": 100,
-      "amt": 150
-     },
-     "note": "Another ₹150 per 100 L on volume billed till 23 Nov."
+     "label": "December Bonanza (instead of volume CN)",
+     "basis": [
+      "Act",
+      "Colour Fresh Vol",
+      "Power Fit Vol"
+     ],
+     "note": "Dealer chooses either the volume CN above or this gift.",
+     "gates": [
+      {
+       "label": "Economy range ≥ 2,000 L",
+       "col": "Act",
+       "min": 2000
+      }
+     ],
+     "slabs": [
+      {
+       "min": 5000,
+       "gift": "2-ton split AC + cabin trolley"
+      }
+     ]
     },
     {
-     "label": "Power Bright extra CN",
+     "label": "Power Bright new dealer offer",
      "basis": "Power Bright Vol",
-     "every": {
-      "size": 100,
-      "amt": 150
-     },
-     "note": "Another ₹150 per 100 L on volume billed till 23 Nov."
+     "note": "One-time, only for dealers who did not bill Power Bright or PB Shine from April to November 2026.",
+     "slabs": [
+      {
+       "min": 100,
+       "amt": 500
+      }
+     ]
     }
    ]
   },
   {
    "group": "Alldry_COMPONENT 1",
    "name": "Alldry waterproofing",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Volume CN",
@@ -678,15 +684,15 @@ window.SLABS = {
       },
       {
        "min": 1500,
-       "pct": 0.055
+       "pct": 0.0525
       },
       {
        "min": 2500,
-       "pct": 0.0575
+       "pct": 0.055
       },
       {
        "min": 5000,
-       "pct": 0.06
+       "pct": 0.0575
       }
      ]
     }
@@ -695,8 +701,8 @@ window.SLABS = {
   {
    "group": "Alldry_COMPONENT 2",
    "name": "Alldry waterproofing · component 2",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Volume CN",
@@ -726,15 +732,15 @@ window.SLABS = {
       },
       {
        "min": 1500,
-       "pct": 0.055
+       "pct": 0.0525
       },
       {
        "min": 2500,
-       "pct": 0.0575
+       "pct": 0.055
       },
       {
        "min": 5000,
-       "pct": 0.06
+       "pct": 0.0575
       }
      ]
     }
@@ -743,8 +749,8 @@ window.SLABS = {
   {
    "group": "Additional Schem Alldry RM & CM",
    "name": "Repair Master & Crack Master",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Volume CN",
@@ -771,15 +777,27 @@ window.SLABS = {
   {
    "group": "Additional Offer Alldry",
    "name": "Alldry extra fixed CN",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
-     "label": "All Alldry products",
-     "basis": "Alldry",
+     "label": "WallnRoof range & Total Stop",
+     "basis": [
+      "Alldry",
+      "-Wallfix 4"
+     ],
      "every": {
       "size": 100,
-      "amt": 900
+      "amt": 1000
+     },
+     "note": "Repair Master, Crack Master and Total Win earn ₹1,300 per 100 L; the working does not split them out, so they are counted here at ₹1,000."
+    },
+    {
+     "label": "Wallfix 4",
+     "basis": "Wallfix 4",
+     "every": {
+      "size": 100,
+      "amt": 1300
      }
     }
    ]
@@ -787,8 +805,8 @@ window.SLABS = {
   {
    "group": "Comp PHP, PFP & PSP",
    "name": "Primers",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Perfect Start (PSP)",
@@ -853,7 +871,7 @@ window.SLABS = {
      ],
      "extra": {
       "size": 50,
-      "amt": 100,
+      "amt": 250,
       "label": "Fixed CN every 50 L"
      }
     },
@@ -877,7 +895,7 @@ window.SLABS = {
      "basis": "PWP Act",
      "every": {
       "size": 50,
-      "amt": 225
+      "amt": 500
      }
     },
     {
@@ -885,7 +903,7 @@ window.SLABS = {
      "basis": "Pro Smooth Primer",
      "every": {
       "size": 50,
-      "amt": 250
+      "amt": 375
      }
     }
    ]
@@ -893,8 +911,8 @@ window.SLABS = {
   {
    "group": "Comp Style Super Bright & Smooth",
    "name": "Super Bright & Super Smooth",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Volume CN",
@@ -902,6 +920,7 @@ window.SLABS = {
      "basis": "Act",
      "pctCol": "CN%",
      "cnCol": "CN",
+     "note": "Super Bright bulk packs: buy 3 get 1 free on invoice.",
      "slabs": [
       {
        "min": 400,
@@ -930,8 +949,8 @@ window.SLABS = {
   {
    "group": "Salt Seal",
    "name": "Salt Seal",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Fixed CN",
@@ -957,13 +976,14 @@ window.SLABS = {
   {
    "group": "Stainers",
    "name": "Universal Stainers",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Fixed CN",
      "basis": "Act",
      "cnCol": "CN",
+     "note": "Extra 2% CN on 5 L or more of Orange Stainer.",
      "slabs": [
       {
        "min": 5,
@@ -996,8 +1016,8 @@ window.SLABS = {
   {
    "group": "Calista_Sparkle Glass Enamel",
    "name": "Sparkle Gloss Enamel",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Volume CN",
@@ -1023,22 +1043,22 @@ window.SLABS = {
       },
       {
        "min": 400,
-       "pct": 0.07,
+       "pct": 0.06,
        "shades": 8
       },
       {
        "min": 750,
-       "pct": 0.075,
+       "pct": 0.065,
        "shades": 8
       },
       {
        "min": 1500,
-       "pct": 0.08,
+       "pct": 0.07,
        "shades": 8
       },
       {
        "min": 2500,
-       "pct": 0.09,
+       "pct": 0.075,
        "shades": 8
       }
      ]
@@ -1048,15 +1068,38 @@ window.SLABS = {
   {
    "group": "Sparkle Satin & PU",
    "name": "Sparkle Satin & PU",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
-     "label": "Frying pan",
+     "label": "One-time CN",
      "basis": "Vol",
-     "every": {
-      "size": 30,
-      "gift": "Branded frying pan (₹2,099)"
+     "slabs": [
+      {
+       "min": 10,
+       "amt": 120
+      },
+      {
+       "min": 20,
+       "amt": 300
+      },
+      {
+       "min": 30,
+       "amt": 500
+      },
+      {
+       "min": 50,
+       "amt": 900
+      },
+      {
+       "min": 75,
+       "amt": 1500
+      }
+     ],
+     "beyond": {
+      "after": 75,
+      "size": 50,
+      "amt": 1100
      }
     }
    ]
@@ -1064,8 +1107,8 @@ window.SLABS = {
   {
    "group": "Cover Max Glass Enamel",
    "name": "Cover Max Gloss Enamel",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Volume CN",
@@ -1092,25 +1135,8 @@ window.SLABS = {
      ],
      "extra": {
       "size": 50,
-      "amt": 350,
+      "amt": 300,
       "label": "Fixed CN every 50 L"
-     }
-    }
-   ]
-  },
-  {
-   "group": "RO & Wood Primer",
-   "name": "Cover Max RO / Sparkle RO / Wood primers",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
-   "parts": [
-    {
-     "label": "Fixed CN",
-     "basis": "Act",
-     "cnCol": "CN",
-     "every": {
-      "size": 50,
-      "amt": 350
      }
     }
    ]
@@ -1118,8 +1144,8 @@ window.SLABS = {
   {
    "group": "Sparkle RO & YO",
    "name": "Sparkle RO, YO & designer finish",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Sparkle RO / YO / Epoxy / Wood",
@@ -1140,7 +1166,7 @@ window.SLABS = {
     {
      "label": "New dealer billing offer",
      "basis": "Act",
-     "note": "One-time CN only for dealers who did not bill Sparkle RO, YO or Epoxy in Aug, Sep and Oct.",
+     "note": "One-time CN only for dealers who did not bill Sparkle RO, YO or Epoxy in Sep, Oct and Nov.",
      "slabs": [
       {
        "min": 50,
@@ -1190,8 +1216,8 @@ window.SLABS = {
   {
    "group": "Ancillary",
    "name": "Ancillary reward & Aluminium Paint",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
+   "period": "1–31 Dec",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Aluminium, Knifing Filler, Clear Varnish",
@@ -1227,26 +1253,10 @@ window.SLABS = {
    ]
   },
   {
-   "group": "True Look Shine",
-   "name": "True Look Shine launch",
-   "period": "1–30 Nov",
-   "ends": "2026-11-30",
-   "parts": [
-    {
-     "label": "Grooming kit",
-     "basis": "Vol",
-     "every": {
-      "size": 30,
-      "gift": "BSC grooming kit (₹1,237)"
-     }
-    }
-   ]
-  },
-  {
    "group": "Softtouch",
    "name": "Allwood Softtouch",
    "period": "Allwood letter",
-   "ends": "2026-11-30",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Gloss (rate on total Softtouch volume)",
@@ -1345,7 +1355,7 @@ window.SLABS = {
    "group": "Melamine",
    "name": "Allwood Melamine",
    "period": "Allwood letter",
-   "ends": "2026-11-30",
+   "ends": "2026-12-31",
    "parts": [
     {
      "label": "Melamine (excl. Ultra Clear)",
@@ -1586,7 +1596,7 @@ var SlabEngine = (function () {
   function analyzePart(p, get) {
     var unit = p.unit || "L";
     var b = 0;
-    asList(p.basis).forEach(function (ref) { b += get.num(ref); });
+    asList(p.basis).forEach(function (ref) { if (/^-/.test(ref)) b -= get.num(ref.slice(1)); else b += get.num(ref); });
     b = Math.round(b * 100) / 100;
     var res = { label: p.label || "", unit: unit, basis: b, period: p.period || "", note: p.note || "", state: b > 0 ? "in" : "none" };
 
